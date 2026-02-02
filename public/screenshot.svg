@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#646cff"/><stop offset="1" stop-color="#535bf2"/></linearGradient>
+    <style>
+      .bg { fill: #0f1724; }
+      .panel { fill: rgba(255,255,255,0.02); stroke: rgba(255,255,255,0.04); }
+      .title { fill: white; font-family: Inter, Arial, sans-serif; font-size: 32px; font-weight:700 }
+      .text { fill: rgba(255,255,255,0.8); font-family: Inter, Arial, sans-serif; font-size: 16px }
+      .card { fill: #071127; stroke: rgba(255,255,255,0.03); rx:10; }
+    </style>
+  </defs>
+  <rect width="1200" height="630" class="bg"/>
+  <rect x="48" y="36" width="1104" height="120" rx="12" class="panel"/>
+  <text x="72" y="88" class="title">Country Search App</text>
+  <text x="72" y="116" class="text">Search countries, filter by region, and view details with border navigation.</text>
+
+  <!-- grid preview -->
+  <rect x="72" y="176" width="1040" height="380" fill="transparent" stroke="rgba(255,255,255,0.02)" rx="12"/>
+
+  <g transform="translate(96,200)">
+    <rect width="320" height="120" rx="10" fill="#0b1a31" stroke="rgba(255,255,255,0.04)" />
+    <rect x="336" width="320" height="120" rx="10" fill="#0b1a31" stroke="rgba(255,255,255,0.04)" />
+    <rect x="672" width="320" height="120" rx="10" fill="#0b1a31" stroke="rgba(255,255,255,0.04)" />
+
+    <rect y="144" width="320" height="120" rx="10" fill="#0b1a31" stroke="rgba(255,255,255,0.04)" />
+    <rect x="336" y="144" width="320" height="120" rx="10" fill="#0b1a31" stroke="rgba(255,255,255,0.04)" />
+    <rect x="672" y="144" width="320" height="120" rx="10" fill="#0b1a31" stroke="rgba(255,255,255,0.04)" />
+
+    <text x="16" y="32" class="text">Pakistan</text>
+    <text x="352" y="32" class="text">Australia</text>
+    <text x="688" y="32" class="text">Brazil</text>
+  </g>
+
+  <g transform="translate(72,516)">
+    <rect width="220" height="72" rx="8" fill="url(#g)" />
+    <text x="32" y="45" fill="white" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">View details</text>
+  </g>
+
+</svg>
