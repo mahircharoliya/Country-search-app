@@ -4,9 +4,25 @@ A small React + Vite application that lets you search countries, filter by regio
 
 ---
 
-## Screenshot
+## Screenshots
 
-![App screenshot](public/screenshot.svg)
+<table>
+<tr>
+<td align="center"><img src="screenshot/Home.png" alt="Home" width="320"><br>Home</td>
+<td align="center"><img src="screenshot/Search.png" alt="Search" width="320"><br>Search</td>
+<td align="center"><img src="screenshot/Sort.png" alt="Sort" width="320"><br>Sort</td>
+</tr>
+<tr>
+<td align="center"><img src="screenshot/Ascending.png" alt="Ascending" width="320"><br>Ascending</td>
+<td align="center"><img src="screenshot/Decending.png" alt="Descending" width="320"><br>Descending</td>
+<td align="center"><img src="screenshot/Deatail.png" alt="Detail" width="320"><br>Detail</td>
+</tr>
+<tr>
+<td align="center"><img src="screenshot/Region.png" alt="Region" width="320"><br>Region</td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
 ---
 
